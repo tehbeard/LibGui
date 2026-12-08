@@ -131,7 +131,7 @@ public class WButton extends WWidget {
 	@Environment(EnvType.CLIENT)
 	private InputResult onClick(int x, int y) {
 		if (enabled && isWithinBounds(x, y)) {
-			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F));
+			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1.0F, 1.0F));
 
 			if (onClick!=null) onClick.run();
 			return InputResult.PROCESSED;
